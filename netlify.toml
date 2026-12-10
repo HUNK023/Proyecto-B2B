@@ -1,0 +1,4 @@
+# Static site: index.html and style.css live at the repository root
+# and are published as-is, with no build step.
+[build]
+  publish = "."
