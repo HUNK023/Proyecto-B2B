@@ -1,0 +1,48 @@
+:root {
+  --navy-950: #0c1526;
+  --navy-900: #101c33;
+  --navy-800: #16223b;
+  --orange-500: #f97316;
+  --orange-600: #ea6a0d;
+  --orange-50: #fff3e8;
+
+  --bg-app: #f5f6f8;
+  --bg-card: #ffffff;
+  --border-subtle: #e6e8ec;
+
+  --text-primary: #12172a;
+  --text-secondary: #6b7280;
+  --text-inverse: #e8ebf1;
+  --text-inverse-muted: #8f9bb3;
+
+  --green-600: #16a34a;
+  --green-50: #ecfdf3;
+  --red-600: #dc2626;
+  --red-50: #fef2f2;
+
+  --radius-md: 10px;
+  --radius-lg: 14px;
+
+  --font-sans: "Inter", "Segoe UI", system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background: var(--bg-app);
+  color: var(--text-primary);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}

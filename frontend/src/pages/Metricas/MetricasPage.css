@@ -1,0 +1,48 @@
+.metrics-page {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.metrics-page-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.metrics-page-title {
+  margin: 0 0 2px;
+  font-size: 1.35rem;
+}
+
+.metrics-page-subtitle {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 0.88rem;
+}
+
+.metrics-date-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card);
+  padding: 8px 14px;
+  border-radius: var(--radius-md);
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.metrics-two-col {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 16px;
+}
+
+@media (max-width: 900px) {
+  .metrics-two-col {
+    grid-template-columns: 1fr;
+  }
+}

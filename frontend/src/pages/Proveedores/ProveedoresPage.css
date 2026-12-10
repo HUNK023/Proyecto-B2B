@@ -1,0 +1,51 @@
+.proveedores-page {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.proveedores-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.proveedor-card-top {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.proveedor-rating {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin: 0 0 14px;
+  font-size: 0.78rem;
+  color: #ca8a04;
+}
+
+.proveedor-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid var(--border-subtle);
+  padding-top: 10px;
+}
+
+.proveedor-orders {
+  font-size: 0.74rem;
+  color: var(--text-secondary);
+}
+
+.proveedor-msg-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+@media (max-width: 1000px) {
+  .proveedores-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

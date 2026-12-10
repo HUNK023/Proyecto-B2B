@@ -1,0 +1,44 @@
+.pattern-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-top: 10px;
+}
+
+.pattern-card-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 9px;
+  background: var(--orange-50);
+  color: var(--orange-600);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.pattern-card-title {
+  margin: 0 0 6px;
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+
+.pattern-card-desc {
+  margin: 0 0 10px;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  line-height: 1.4;
+}
+
+.pattern-card-suggestion {
+  margin: 0;
+  font-size: 0.76rem;
+  color: var(--orange-600);
+  font-weight: 500;
+}
+
+@media (max-width: 900px) {
+  .pattern-grid {
+    grid-template-columns: 1fr;
+  }
+}

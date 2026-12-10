@@ -1,0 +1,78 @@
+.perfil-empresa-page {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.perfil-card-top {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--border-subtle);
+  margin-bottom: 18px;
+}
+
+.perfil-avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  background: var(--navy-950);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.perfil-card-info {
+  flex: 1;
+}
+
+.perfil-card-name {
+  margin: 0 0 2px;
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.perfil-card-location {
+  margin: 0 0 6px;
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+}
+
+.perfil-card-rating {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin: 0;
+  font-size: 0.8rem;
+  color: #ca8a04;
+}
+
+.perfil-field {
+  margin-bottom: 16px;
+}
+
+.perfil-field:last-child {
+  margin-bottom: 0;
+}
+
+.perfil-field-label {
+  margin: 0 0 4px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.perfil-field-value {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.perfil-input { width: 100%; box-sizing: border-box; border: 1px solid var(--border-subtle); border-radius: var(--radius-md); padding: 9px 10px; font: inherit; font-size: 0.86rem; outline: none; background: #fff; resize: vertical; }
+.perfil-input:focus { border-color: var(--orange-500); }
+.perfil-actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 8px; }

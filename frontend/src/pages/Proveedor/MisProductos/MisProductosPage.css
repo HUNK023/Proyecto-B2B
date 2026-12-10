@@ -1,0 +1,47 @@
+.mis-productos-page {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.mis-productos-add {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+.stock-empty {
+  color: var(--red-600);
+  font-weight: 600;
+}
+
+.toggle-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-app);
+  color: var(--text-secondary);
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 600;
+}
+
+.toggle-pill-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: var(--text-secondary);
+}
+
+.toggle-pill.is-on {
+  background: var(--green-50);
+  color: var(--green-600);
+  border-color: transparent;
+}
+
+.toggle-pill.is-on .toggle-pill-dot {
+  background: var(--green-600);
+}

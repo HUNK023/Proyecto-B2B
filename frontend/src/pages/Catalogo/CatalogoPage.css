@@ -1,0 +1,16 @@
+.catalogo-page {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.catalogo-page .section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.catalogo-page .section-title {
+  margin: 0;
+  font-size: 1.05rem;
+}

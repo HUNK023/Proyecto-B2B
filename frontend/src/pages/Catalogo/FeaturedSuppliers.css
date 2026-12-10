@@ -1,0 +1,47 @@
+.supplier-mini-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-top: 12px;
+}
+
+.supplier-mini-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 16px;
+  text-align: center;
+}
+
+.supplier-mini-card .supplier-avatar {
+  margin: 0 auto 8px;
+}
+
+.supplier-mini-name {
+  margin: 0 0 2px;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.supplier-mini-location {
+  margin: 0 0 6px;
+  font-size: 0.74rem;
+  color: var(--text-secondary);
+}
+
+.supplier-mini-rating {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  margin: 0;
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: #ca8a04;
+}
+
+@media (max-width: 900px) {
+  .supplier-mini-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

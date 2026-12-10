@@ -1,0 +1,75 @@
+.reco-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-top: 10px;
+}
+
+.reco-card {
+  position: relative;
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 14px;
+}
+
+.reco-badge {
+  display: inline-block;
+  background: var(--green-50);
+  color: var(--green-600);
+  font-size: 0.66rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  margin-bottom: 8px;
+}
+
+.reco-card-image {
+  height: 80px;
+  border-radius: var(--radius-md);
+  background: var(--bg-app);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-secondary);
+  margin-bottom: 10px;
+  overflow: hidden;
+}
+
+.reco-card-name {
+  margin: 0 0 3px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  min-height: 34px;
+}
+
+.reco-card-supplier {
+  margin: 0 0 6px;
+  font-size: 0.72rem;
+  color: var(--text-secondary);
+}
+
+.reco-card-price {
+  margin: 0 0 4px;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.reco-card-tag {
+  margin: 0 0 10px;
+  font-size: 0.72rem;
+  color: var(--green-600);
+  font-weight: 600;
+}
+
+.reco-card-btn {
+  width: 100%;
+  text-align: center;
+  justify-content: center;
+}
+
+@media (max-width: 900px) {
+  .reco-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

@@ -1,0 +1,131 @@
+.app-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 24px;
+  background: var(--navy-950);
+  border-bottom: 1px solid var(--navy-800);
+}
+
+.header-menu-btn {
+  border: none;
+  background: transparent;
+  color: var(--text-inverse-muted);
+  display: flex;
+  padding: 6px;
+  border-radius: 8px;
+}
+
+.header-menu-btn:hover {
+  background: var(--navy-800);
+  color: var(--text-inverse);
+}
+
+.header-search {
+  flex: 1;
+  max-width: 420px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--navy-900);
+  border: 1px solid var(--navy-800);
+  border-radius: 999px;
+  padding: 8px 14px;
+  color: var(--text-inverse-muted);
+}
+
+.header-search input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: var(--text-inverse);
+  font-size: 0.88rem;
+}
+
+.header-search input::placeholder {
+  color: var(--text-inverse-muted);
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+}
+
+.header-icon-btn {
+  position: relative;
+  border: none;
+  background: transparent;
+  color: var(--text-inverse-muted);
+  padding: 8px;
+  border-radius: 8px;
+  display: flex;
+}
+
+.header-icon-btn:hover {
+  background: var(--navy-800);
+  color: var(--text-inverse);
+}
+
+.header-icon-badge {
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  background: var(--orange-500);
+  color: white;
+  font-size: 0.62rem;
+  font-weight: 700;
+  min-width: 15px;
+  height: 15px;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.header-profile {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  border: none;
+  background: transparent;
+  padding: 4px 6px;
+  border-radius: 10px;
+  color: var(--text-inverse);
+}
+
+.header-profile:hover {
+  background: var(--navy-800);
+}
+
+.header-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  background: var(--orange-500);
+  color: white;
+  font-size: 0.78rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.header-profile-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  line-height: 1.2;
+}
+
+.header-profile-name {
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.header-profile-role {
+  font-size: 0.72rem;
+  color: var(--text-inverse-muted);
+}

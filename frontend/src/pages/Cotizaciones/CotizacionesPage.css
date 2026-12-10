@@ -1,0 +1,32 @@
+.cotizacion-page {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.cotizacion-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.icon-back-btn {
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card);
+  width: 34px;
+  height: 34px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-primary);
+}
+
+.icon-back-btn:hover {
+  background: var(--bg-app);
+}
+
+.cotizacion-title {
+  margin: 0;
+  font-size: 1.25rem;
+}

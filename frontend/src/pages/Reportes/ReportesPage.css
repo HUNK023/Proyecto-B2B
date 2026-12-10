@@ -1,0 +1,87 @@
+.reportes-page {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.reportes-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.reportes-summary {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.reportes-summary-item {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 14px 20px;
+  flex: 1;
+  min-width: 160px;
+}
+
+.reportes-summary-value {
+  margin: 0 0 2px;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.reportes-summary-label {
+  margin: 0;
+  font-size: 0.76rem;
+  color: var(--text-secondary);
+}
+
+.reportes-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.reporte-card-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  background: var(--orange-50);
+  color: var(--orange-600);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.reporte-card-title {
+  margin: 0 0 4px;
+  font-size: 0.95rem;
+}
+
+.reporte-card-desc {
+  margin: 0 0 10px;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  line-height: 1.4;
+}
+
+.reporte-card-date {
+  margin: 0 0 14px;
+  font-size: 0.72rem;
+  color: var(--text-secondary);
+}
+
+.reporte-card-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+@media (max-width: 900px) {
+  .reportes-grid {
+    grid-template-columns: 1fr;
+  }
+}

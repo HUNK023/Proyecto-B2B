@@ -1,0 +1,105 @@
+.pedidos-page {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.pedidos-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.pedido-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.pedido-id {
+  margin: 0;
+  font-weight: 700;
+  font-size: 0.92rem;
+}
+
+.pedido-supplier {
+  margin: 2px 0 0;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+.pedido-eta {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--orange-600);
+  white-space: nowrap;
+}
+
+.pedido-items {
+  margin: 10px 0 18px;
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+}
+
+.tracker {
+  display: flex;
+  align-items: center;
+}
+
+.tracker-step {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  position: relative;
+}
+
+.tracker-step:last-child {
+  flex: 0 0 auto;
+}
+
+.tracker-dot {
+  width: 26px;
+  height: 26px;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--border-subtle);
+  color: var(--text-secondary);
+  flex-shrink: 0;
+}
+
+.tracker-step.is-active .tracker-dot {
+  background: var(--orange-500);
+  color: white;
+}
+
+.tracker-step.is-done .tracker-dot {
+  background: var(--green-600);
+  color: white;
+}
+
+.tracker-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+
+.tracker-step.is-active .tracker-label,
+.tracker-step.is-done .tracker-label {
+  color: var(--text-primary);
+}
+
+.tracker-line {
+  flex: 1;
+  height: 2px;
+  background: var(--border-subtle);
+  margin: 0 8px;
+}
+
+.tracker-line.is-done {
+  background: var(--green-600);
+}

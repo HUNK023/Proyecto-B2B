@@ -1,0 +1,14 @@
+.pf-backdrop { position: fixed; inset: 0; background: rgba(12, 21, 38, 0.5); display: flex; align-items: center; justify-content: center; z-index: 10000; padding: 16px; }
+.pf-modal { background: #fff; border-radius: var(--radius-lg); width: 100%; max-width: 480px; padding: 20px 22px; display: flex; flex-direction: column; gap: 14px; box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25); max-height: 92vh; overflow-y: auto; }
+.pf-head { display: flex; justify-content: space-between; align-items: center; }
+.pf-head h3 { margin: 0; font-size: 1.05rem; }
+.pf-close { border: none; background: transparent; cursor: pointer; color: var(--text-secondary); padding: 4px; border-radius: 6px; }
+.pf-close:hover { background: var(--bg-app); }
+.pf-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.pf-field { display: flex; flex-direction: column; gap: 5px; font-size: 0.76rem; font-weight: 600; color: var(--text-secondary); }
+.pf-field input, .pf-field select { border: 1px solid var(--border-subtle); border-radius: var(--radius-md); padding: 9px 10px; font: inherit; font-size: 0.86rem; font-weight: 400; color: var(--text-primary); background: #fff; outline: none; }
+.pf-field input:focus, .pf-field select:focus { border-color: var(--orange-500); }
+.pf-field input:disabled { background: var(--bg-app); }
+.pf-hint { margin: 0; padding: 9px 11px; border-radius: var(--radius-md); background: var(--green-50); color: var(--green-600); font-size: 0.76rem; line-height: 1.4; }
+.pf-error { margin: 0; color: var(--red-600); font-size: 0.78rem; }
+.pf-actions { display: flex; justify-content: flex-end; gap: 10px; }

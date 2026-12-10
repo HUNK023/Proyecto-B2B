@@ -1,0 +1,45 @@
+.favoritos-page {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+
+.favoritos-page section .section-title {
+  margin: 0 0 10px;
+}
+
+.favoritos-empty {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.favorite-toggle {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 26px;
+  height: 26px;
+  border-radius: 999px;
+  border: none;
+  background: white;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--border-subtle);
+}
+
+.favorite-toggle.is-active {
+  color: var(--red-600);
+}
+
+.favorite-toggle.corner {
+  position: static;
+  margin-left: auto;
+  box-shadow: none;
+  background: transparent;
+}
+
+.product-card-image {
+  position: relative;
+}

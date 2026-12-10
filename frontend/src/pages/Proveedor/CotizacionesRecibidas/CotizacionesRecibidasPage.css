@@ -1,0 +1,10 @@
+.cotizaciones-recibidas-page {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.primary-btn.small {
+  padding: 6px 12px;
+  font-size: 0.78rem;
+}

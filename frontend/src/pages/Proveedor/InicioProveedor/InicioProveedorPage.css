@@ -1,0 +1,48 @@
+.inicio-proveedor-page {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.seller-activity-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-top: 10px;
+}
+
+.seller-activity-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 4px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.seller-activity-row:last-child {
+  border-bottom: none;
+}
+
+.seller-activity-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  background: var(--orange-50);
+  color: var(--orange-600);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.seller-activity-text {
+  flex: 1;
+  margin: 0;
+  font-size: 0.82rem;
+}
+
+.seller-activity-time {
+  font-size: 0.72rem;
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
